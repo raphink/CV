@@ -1,0 +1,57 @@
+{
+  "slideCueNote": "Approximate anchors matched against the official recording at its chapter points and checked against the 24-page deck. Intermediate slide transitions are not individually timed; the map only advances where the recording frame confirmed the matching slide.",
+  "slideCues": [
+    {
+      "time": 0,
+      "page": 1
+    },
+    {
+      "time": 57,
+      "page": 3
+    },
+    {
+      "time": 111,
+      "page": 4
+    },
+    {
+      "time": 309,
+      "page": 6
+    },
+    {
+      "time": 376,
+      "page": 8
+    },
+    {
+      "time": 478,
+      "page": 9
+    },
+    {
+      "time": 653,
+      "page": 10
+    },
+    {
+      "time": 869,
+      "page": 13
+    },
+    {
+      "time": 1043,
+      "page": 14
+    },
+    {
+      "time": 1243,
+      "page": 18
+    },
+    {
+      "time": 1341,
+      "page": 20
+    },
+    {
+      "time": 1413,
+      "page": 22
+    },
+    {
+      "time": 1530,
+      "page": 23
+    }
+  ]
+}
