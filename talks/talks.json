@@ -12,7 +12,8 @@
     "recordingUrl": "https://media.infra.letsboot.com/aedzh26-videos/s06-01-raphael-pinson-talk.20261205-1559-f1c7a306d0ee4c94.mp4",
     "recordingType": "video/mp4",
     "recordingPageUrl": "https://www.agenticdays.com/watch/1267144-the-agentic-lab-factory-how-i-stopped-writing-labs-and",
-    "recordingLinkLabel": "Watch the recording ↗"
+    "recordingLinkLabel": "Watch the recording ↗",
+    "cueFile": "cues/the-agentic-lab-factory.json"
   },
   {
     "title": "Découvrez la plateforme Isovalent Enterprise : connectez et sécurisez Kubernetes",
